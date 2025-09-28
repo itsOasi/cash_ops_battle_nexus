@@ -1,0 +1,11 @@
+{
+    "units":[
+        {
+            "name":"Soldier",
+            "texture":"Soldier.png",
+            "maxHealth":100,
+            "behaviors":["basicMove", "basicAttack"]
+        }
+    ]
+
+}
